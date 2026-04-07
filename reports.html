@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports & Analytics - MediCare Health Center</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0d9488',
+                        secondary: '#14b8a6',
+                        accent: '#5eead4',
+                        dark: '#0f766e',
+                        light: '#f0fdfa'
+                    },
+                    fontFamily: { sans: ['Inter', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        * { font-family: 'Inter', sans-serif; }
+        .sidebar-link:hover { background-color: rgba(13, 148, 136, 0.1); color: #0d9488; }
+        .sidebar-link.active { background-color: rgba(13, 148, 136, 0.15); border-right: 3px solid #0d9488; color: #0d9488; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <div class="flex h-screen">
+        <aside class="w-64 bg-white shadow-lg flex flex-col flex-shrink-0">
+            <div class="p-6 border-b">
+                <div class="flex items-center">
+                    <svg class="h-8 w-8 text-primary" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                    <span class="ml-2 text-lg font-bold text-gray-800">MediCare<span class="text-primary">Health</span></span>
+                </div>
+            </div>
+            <nav class="flex-1 py-4 overflow-y-auto">
+                <a href="staff-dashboard.html" class="sidebar-link flex items-center px-6 py-3 text-gray-600 transition"><svg class="w-5 h-5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/></svg>Dashboard</a>
+                <a href="patient-registration.html" class="sidebar-link flex items-center px-6 py-3 text-gray-600 transition"><svg class="w-5 h-5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z"/></svg>Register Patient</a>
+                <a href="patient-records.html" class="sidebar-link flex items-center px-6 py-3 text-gray-600 transition"><svg class="w-5 h-5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>Patient Records</a>
+                <a href="appointments.html" class="sidebar-link flex items-center px-6 py-3 text-gray-600 transition"><svg class="w-5 h-5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>Appointments</a>
+                <a href="consultation.html" class="sidebar-link flex items-center px-6 py-3 text-gray-600 transition"><svg class="w-5 h-5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>Consultations</a>
+                <a href="reports.html" class="sidebar-link active flex items-center px-6 py-3 transition"><svg class="w-5 h-5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>Reports</a>
+                <a href="admin-dashboard.html" class="sidebar-link flex items-center px-6 py-3 text-gray-600 transition"><svg class="w-5 h-5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>Admin</a>
+                <a href="settings.html" class="sidebar-link flex items-center px-6 py-3 text-gray-600 transition"><svg class="w-5 h-5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>Settings</a>
+            </nav>
+            <div class="p-4 border-t">
+                <a href="index.html" class="flex items-center px-6 py-3 text-gray-600 hover:text-red-600 transition rounded-lg hover:bg-red-50">
+                    <svg class="w-5 h-5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"/></svg>
+                    Logout
+                </a>
+            </div>
+        </aside>
+        <main class="flex-1 overflow-auto">
+            <header class="bg-white shadow-sm px-8 py-4 flex items-center justify-between">
+                <div>
+                    <h1 class="text-2xl font-bold text-gray-800">Reports &amp; Analytics</h1>
+                    <p class="text-sm text-gray-500">Monthly statistics and health trends</p>
+                </div>
+                <div class="flex items-center gap-3">
+                    <select class="border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-primary">
+                        <option>April 2024</option>
+                        <option>March 2024</option>
+                        <option>February 2024</option>
+                    </select>
+                    <button class="bg-primary text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-dark transition">Export PDF</button>
+                </div>
+            </header>
+
+            <div class="p-8">
+                <!-- Summary Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+                    <div class="bg-white rounded-xl shadow-sm p-6 border-l-4 border-primary">
+                        <p class="text-gray-500 text-sm">New Patients</p>
+                        <h3 class="text-3xl font-bold text-gray-800 mt-1">128</h3>
+                        <p class="text-xs text-green-600 mt-1">&#x25B2; 15% vs last month</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-sm p-6 border-l-4 border-blue-400">
+                        <p class="text-gray-500 text-sm">Total Appointments</p>
+                        <h3 class="text-3xl font-bold text-gray-800 mt-1">342</h3>
+                        <p class="text-xs text-blue-600 mt-1">89% completion rate</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-sm p-6 border-l-4 border-green-400">
+                        <p class="text-gray-500 text-sm">Consultations</p>
+                        <h3 class="text-3xl font-bold text-gray-800 mt-1">289</h3>
+                        <p class="text-xs text-green-600 mt-1">&#x25B2; 8% vs last month</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-sm p-6 border-l-4 border-yellow-400">
+                        <p class="text-gray-500 text-sm">Avg. Daily Visits</p>
+                        <h3 class="text-3xl font-bold text-gray-800 mt-1">34</h3>
+                        <p class="text-xs text-yellow-600 mt-1">Peak: Tuesdays</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
+                    <!-- Top Diagnoses -->
+                    <div class="bg-white rounded-xl shadow-sm p-6">
+                        <h2 class="text-lg font-semibold text-gray-800 mb-4">Top Diagnoses This Month</h2>
+                        <div class="space-y-4">
+                            <div>
+                                <div class="flex justify-between text-sm mb-1">
+                                    <span class="text-gray-700">Hypertension</span>
+                                    <span class="text-gray-500">82 cases</span>
+                                </div>
+                                <div class="w-full bg-gray-100 rounded-full h-2">
+                                    <div class="bg-primary h-2 rounded-full" style="width:82%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-sm mb-1">
+                                    <span class="text-gray-700">Diabetes Mellitus</span>
+                                    <span class="text-gray-500">64 cases</span>
+                                </div>
+                                <div class="w-full bg-gray-100 rounded-full h-2">
+                                    <div class="bg-blue-400 h-2 rounded-full" style="width:64%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-sm mb-1">
+                                    <span class="text-gray-700">Upper Respiratory Infection</span>
+                                    <span class="text-gray-500">58 cases</span>
+                                </div>
+                                <div class="w-full bg-gray-100 rounded-full h-2">
+                                    <div class="bg-green-400 h-2 rounded-full" style="width:58%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-sm mb-1">
+                                    <span class="text-gray-700">Asthma</span>
+                                    <span class="text-gray-500">41 cases</span>
+                                </div>
+                                <div class="w-full bg-gray-100 rounded-full h-2">
+                                    <div class="bg-yellow-400 h-2 rounded-full" style="width:41%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-sm mb-1">
+                                    <span class="text-gray-700">Heart Disease</span>
+                                    <span class="text-gray-500">29 cases</span>
+                                </div>
+                                <div class="w-full bg-gray-100 rounded-full h-2">
+                                    <div class="bg-red-400 h-2 rounded-full" style="width:29%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Age Distribution -->
+                    <div class="bg-white rounded-xl shadow-sm p-6">
+                        <h2 class="text-lg font-semibold text-gray-800 mb-4">Patient Age Distribution</h2>
+                        <div class="space-y-4">
+                            <div>
+                                <div class="flex justify-between text-sm mb-1">
+                                    <span class="text-gray-700">0 - 17 (Pediatric)</span>
+                                    <span class="text-gray-500">18%</span>
+                                </div>
+                                <div class="w-full bg-gray-100 rounded-full h-2">
+                                    <div class="bg-secondary h-2 rounded-full" style="width:18%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-sm mb-1">
+                                    <span class="text-gray-700">18 - 35 (Young Adult)</span>
+                                    <span class="text-gray-500">27%</span>
+                                </div>
+                                <div class="w-full bg-gray-100 rounded-full h-2">
+                                    <div class="bg-primary h-2 rounded-full" style="width:27%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-sm mb-1">
+                                    <span class="text-gray-700">36 - 59 (Adult)</span>
+                                    <span class="text-gray-500">38%</span>
+                                </div>
+                                <div class="w-full bg-gray-100 rounded-full h-2">
+                                    <div class="bg-primary h-2 rounded-full" style="width:38%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-sm mb-1">
+                                    <span class="text-gray-700">60+ (Senior)</span>
+                                    <span class="text-gray-500">17%</span>
+                                </div>
+                                <div class="w-full bg-gray-100 rounded-full h-2">
+                                    <div class="bg-yellow-400 h-2 rounded-full" style="width:17%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-6 pt-4 border-t grid grid-cols-2 gap-4 text-center">
+                            <div>
+                                <p class="text-2xl font-bold text-gray-800">58%</p>
+                                <p class="text-xs text-gray-500">Female Patients</p>
+                            </div>
+                            <div>
+                                <p class="text-2xl font-bold text-gray-800">42%</p>
+                                <p class="text-xs text-gray-500">Male Patients</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Monthly Trend Table -->
+                <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <div class="px-6 py-4 border-b">
+                        <h2 class="text-lg font-semibold text-gray-800">Monthly Trend Summary</h2>
+                    </div>
+                    <table class="w-full">
+                        <thead class="bg-gray-50">
+                            <tr class="text-left text-gray-500 text-sm">
+                                <th class="px-6 py-4 font-medium">Month</th>
+                                <th class="px-6 py-4 font-medium">New Patients</th>
+                                <th class="px-6 py-4 font-medium">Appointments</th>
+                                <th class="px-6 py-4 font-medium">Consultations</th>
+                                <th class="px-6 py-4 font-medium">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-100">
+                            <tr class="hover:bg-gray-50 transition"><td class="px-6 py-4 text-sm font-medium text-gray-800">April 2024</td><td class="px-6 py-4 text-sm text-gray-600">128</td><td class="px-6 py-4 text-sm text-gray-600">342</td><td class="px-6 py-4 text-sm text-gray-600">289</td><td class="px-6 py-4"><span class="px-2 py-1 rounded-full text-xs font-medium bg-blue-100 text-blue-700">In Progress</span></td></tr>
+                            <tr class="hover:bg-gray-50 transition"><td class="px-6 py-4 text-sm font-medium text-gray-800">March 2024</td><td class="px-6 py-4 text-sm text-gray-600">111</td><td class="px-6 py-4 text-sm text-gray-600">316</td><td class="px-6 py-4 text-sm text-gray-600">267</td><td class="px-6 py-4"><span class="px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-700">Complete</span></td></tr>
+                            <tr class="hover:bg-gray-50 transition"><td class="px-6 py-4 text-sm font-medium text-gray-800">February 2024</td><td class="px-6 py-4 text-sm text-gray-600">98</td><td class="px-6 py-4 text-sm text-gray-600">271</td><td class="px-6 py-4 text-sm text-gray-600">240</td><td class="px-6 py-4"><span class="px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-700">Complete</span></td></tr>
+                            <tr class="hover:bg-gray-50 transition"><td class="px-6 py-4 text-sm font-medium text-gray-800">January 2024</td><td class="px-6 py-4 text-sm text-gray-600">104</td><td class="px-6 py-4 text-sm text-gray-600">299</td><td class="px-6 py-4 text-sm text-gray-600">258</td><td class="px-6 py-4"><span class="px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-700">Complete</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

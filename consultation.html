@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consultation - MediCare Health Center</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0d9488',
+                        secondary: '#14b8a6',
+                        accent: '#5eead4',
+                        dark: '#0f766e',
+                        light: '#f0fdfa'
+                    },
+                    fontFamily: { sans: ['Inter', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        * { font-family: 'Inter', sans-serif; }
+        .sidebar-link:hover { background-color: rgba(13, 148, 136, 0.1); color: #0d9488; }
+        .sidebar-link.active { background-color: rgba(13, 148, 136, 0.15); border-right: 3px solid #0d9488; color: #0d9488; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <div class="flex h-screen">
+        <aside class="w-64 bg-white shadow-lg flex flex-col flex-shrink-0">
+            <div class="p-6 border-b">
+                <div class="flex items-center">
+                    <svg class="h-8 w-8 text-primary" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                    <span class="ml-2 text-lg font-bold text-gray-800">MediCare<span class="text-primary">Health</span></span>
+                </div>
+            </div>
+            <nav class="flex-1 py-4 overflow-y-auto">
+                <a href="staff-dashboard.html" class="sidebar-link flex items-center px-6 py-3 text-gray-600 transition"><svg class="w-5 h-5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/></svg>Dashboard</a>
+                <a href="patient-registration.html" class="sidebar-link flex items-center px-6 py-3 text-gray-600 transition"><svg class="w-5 h-5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z"/></svg>Register Patient</a>
+                <a href="patient-records.html" class="sidebar-link flex items-center px-6 py-3 text-gray-600 transition"><svg class="w-5 h-5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>Patient Records</a>
+                <a href="appointments.html" class="sidebar-link flex items-center px-6 py-3 text-gray-600 transition"><svg class="w-5 h-5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>Appointments</a>
+                <a href="consultation.html" class="sidebar-link active flex items-center px-6 py-3 transition"><svg class="w-5 h-5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>Consultations</a>
+                <a href="reports.html" class="sidebar-link flex items-center px-6 py-3 text-gray-600 transition"><svg class="w-5 h-5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>Reports</a>
+                <a href="admin-dashboard.html" class="sidebar-link flex items-center px-6 py-3 text-gray-600 transition"><svg class="w-5 h-5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>Admin</a>
+                <a href="settings.html" class="sidebar-link flex items-center px-6 py-3 text-gray-600 transition"><svg class="w-5 h-5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>Settings</a>
+            </nav>
+            <div class="p-4 border-t">
+                <a href="index.html" class="flex items-center px-6 py-3 text-gray-600 hover:text-red-600 transition rounded-lg hover:bg-red-50">
+                    <svg class="w-5 h-5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"/></svg>
+                    Logout
+                </a>
+            </div>
+        </aside>
+        <main class="flex-1 overflow-auto">
+            <header class="bg-white shadow-sm px-8 py-4 flex items-center justify-between">
+                <div>
+                    <h1 class="text-2xl font-bold text-gray-800">Consultation</h1>
+                    <p class="text-sm text-gray-500">Record patient consultation notes</p>
+                </div>
+                <div class="flex items-center gap-4">
+                    <span class="text-sm text-gray-500">Dr. Reyes</span>
+                    <div class="w-9 h-9 bg-primary rounded-full flex items-center justify-center text-white font-semibold text-sm">DR</div>
+                </div>
+            </header>
+
+            <div class="p-8">
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <!-- Patient Info Card -->
+                    <div class="lg:col-span-1 space-y-6">
+                        <div class="bg-white rounded-xl shadow-sm p-6">
+                            <h2 class="text-lg font-semibold text-gray-800 mb-4">Patient Information</h2>
+                            <div class="flex items-center gap-4 mb-4">
+                                <div class="w-16 h-16 bg-teal-100 rounded-full flex items-center justify-center text-primary font-bold text-xl">JD</div>
+                                <div>
+                                    <p class="font-semibold text-gray-800">Juan Dela Cruz</p>
+                                    <p class="text-sm text-gray-500">PID-2024-001</p>
+                                </div>
+                            </div>
+                            <div class="space-y-2 text-sm">
+                                <div class="flex justify-between">
+                                    <span class="text-gray-500">Age</span>
+                                    <span class="text-gray-800 font-medium">45 years old</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-gray-500">Gender</span>
+                                    <span class="text-gray-800 font-medium">Male</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-gray-500">Blood Type</span>
+                                    <span class="text-gray-800 font-medium">O+</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-gray-500">Allergies</span>
+                                    <span class="text-gray-800 font-medium">Penicillin</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-gray-500">Last Visit</span>
+                                    <span class="text-gray-800 font-medium">Mar 15, 2024</span>
+                                </div>
+                            </div>
+                            <a href="patient-profile.html" class="mt-4 block text-center border border-primary text-primary px-4 py-2 rounded-lg text-sm font-medium hover:bg-light transition">View Full Profile</a>
+                        </div>
+
+                        <div class="bg-white rounded-xl shadow-sm p-6">
+                            <h2 class="text-sm font-semibold text-gray-800 mb-3">Known Conditions</h2>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-700">Hypertension</span>
+                                <span class="px-2 py-1 rounded-full text-xs font-medium bg-yellow-100 text-yellow-700">Diabetes Type 2</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Consultation Form -->
+                    <div class="lg:col-span-2 space-y-6">
+                        <div class="bg-white rounded-xl shadow-sm p-6">
+                            <h2 class="text-lg font-semibold text-gray-800 mb-6">Consultation Details</h2>
+                            <div class="grid md:grid-cols-2 gap-6 mb-6">
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Consultation Date</label>
+                                    <input type="date" value="2024-04-07"
+                                        class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Consultation Type</label>
+                                    <select class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary">
+                                        <option>Routine Check-up</option>
+                                        <option>Follow-up</option>
+                                        <option>New Complaint</option>
+                                        <option>Urgent Care</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="mb-6">
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Chief Complaint</label>
+                                <input type="text" placeholder="e.g. Headache, chest pain, fever..."
+                                    class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent">
+                            </div>
+
+                            <div class="mb-6">
+                                <h3 class="text-sm font-semibold text-gray-800 mb-3">Vital Signs</h3>
+                                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                                    <div>
+                                        <label class="block text-xs font-medium text-gray-700 mb-2">BP (mmHg)</label>
+                                        <input type="text" placeholder="120/80"
+                                            class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent">
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs font-medium text-gray-700 mb-2">Temp (&#x00B0;C)</label>
+                                        <input type="text" placeholder="36.5"
+                                            class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent">
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs font-medium text-gray-700 mb-2">Pulse (bpm)</label>
+                                        <input type="text" placeholder="72"
+                                            class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent">
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs font-medium text-gray-700 mb-2">Weight (kg)</label>
+                                        <input type="text" placeholder="70"
+                                            class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mb-6">
+                                <label class="block text-sm font-medium text-gray-700 mb-2">History of Present Illness</label>
+                                <textarea rows="3" placeholder="Describe the current illness, onset, duration, and related symptoms..."
+                                    class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent resize-none"></textarea>
+                            </div>
+
+                            <div class="mb-6">
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Physical Examination Findings</label>
+                                <textarea rows="3" placeholder="Record physical examination findings..."
+                                    class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent resize-none"></textarea>
+                            </div>
+
+                            <div class="mb-6">
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Diagnosis / Assessment</label>
+                                <input type="text" placeholder="e.g. Hypertension Stage 2, URTI..."
+                                    class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent">
+                            </div>
+
+                            <div class="mb-6">
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Treatment Plan / Prescription</label>
+                                <textarea rows="4" placeholder="Medications, dosage, frequency, and duration. Also include referrals if needed..."
+                                    class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent resize-none"></textarea>
+                            </div>
+
+                            <div class="mb-6">
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Follow-up</label>
+                                <div class="grid md:grid-cols-2 gap-4">
+                                    <input type="date" class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent">
+                                    <input type="text" placeholder="Follow-up instructions..."
+                                        class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent">
+                                </div>
+                            </div>
+
+                            <div class="flex gap-3">
+                                <button class="flex-1 border border-gray-300 text-gray-700 px-4 py-3 rounded-lg text-sm font-medium hover:bg-gray-50 transition">Save as Draft</button>
+                                <button class="flex-1 bg-primary text-white px-4 py-3 rounded-lg text-sm font-medium hover:bg-dark transition">&#x2713; Save Consultation Record</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

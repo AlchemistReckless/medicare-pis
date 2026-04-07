@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointments - MediCare Health Center</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0d9488',
+                        secondary: '#14b8a6',
+                        accent: '#5eead4',
+                        dark: '#0f766e',
+                        light: '#f0fdfa'
+                    },
+                    fontFamily: { sans: ['Inter', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        * { font-family: 'Inter', sans-serif; }
+        .sidebar-link:hover { background-color: rgba(13, 148, 136, 0.1); color: #0d9488; }
+        .sidebar-link.active { background-color: rgba(13, 148, 136, 0.15); border-right: 3px solid #0d9488; color: #0d9488; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <div class="flex h-screen">
+        <aside class="w-64 bg-white shadow-lg flex flex-col flex-shrink-0">
+            <div class="p-6 border-b">
+                <div class="flex items-center">
+                    <svg class="h-8 w-8 text-primary" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                    <span class="ml-2 text-lg font-bold text-gray-800">MediCare<span class="text-primary">Health</span></span>
+                </div>
+            </div>
+            <nav class="flex-1 py-4 overflow-y-auto">
+                <a href="staff-dashboard.html" class="sidebar-link flex items-center px-6 py-3 text-gray-600 transition"><svg class="w-5 h-5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/></svg>Dashboard</a>
+                <a href="patient-registration.html" class="sidebar-link flex items-center px-6 py-3 text-gray-600 transition"><svg class="w-5 h-5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z"/></svg>Register Patient</a>
+                <a href="patient-records.html" class="sidebar-link flex items-center px-6 py-3 text-gray-600 transition"><svg class="w-5 h-5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>Patient Records</a>
+                <a href="appointments.html" class="sidebar-link active flex items-center px-6 py-3 transition"><svg class="w-5 h-5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>Appointments</a>
+                <a href="consultation.html" class="sidebar-link flex items-center px-6 py-3 text-gray-600 transition"><svg class="w-5 h-5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>Consultations</a>
+                <a href="reports.html" class="sidebar-link flex items-center px-6 py-3 text-gray-600 transition"><svg class="w-5 h-5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>Reports</a>
+                <a href="admin-dashboard.html" class="sidebar-link flex items-center px-6 py-3 text-gray-600 transition"><svg class="w-5 h-5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>Admin</a>
+                <a href="settings.html" class="sidebar-link flex items-center px-6 py-3 text-gray-600 transition"><svg class="w-5 h-5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>Settings</a>
+            </nav>
+            <div class="p-4 border-t">
+                <a href="index.html" class="flex items-center px-6 py-3 text-gray-600 hover:text-red-600 transition rounded-lg hover:bg-red-50">
+                    <svg class="w-5 h-5 mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"/></svg>
+                    Logout
+                </a>
+            </div>
+        </aside>
+        <main class="flex-1 overflow-auto">
+            <header class="bg-white shadow-sm px-8 py-4 flex items-center justify-between">
+                <div>
+                    <h1 class="text-2xl font-bold text-gray-800">Appointments</h1>
+                    <p class="text-sm text-gray-500">Manage and schedule patient appointments</p>
+                </div>
+                <button onclick="document.getElementById('newApptModal').classList.remove('hidden')"
+                    class="bg-primary text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-dark transition flex items-center gap-2">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+                    New Appointment
+                </button>
+            </header>
+
+            <div class="p-8">
+                <!-- Filter Bar -->
+                <div class="bg-white rounded-xl shadow-sm p-4 mb-6 flex flex-wrap items-center gap-4">
+                    <div class="flex-1 min-w-48">
+                        <input type="text" placeholder="Search patient name..."
+                            class="w-full border border-gray-300 rounded-lg px-4 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-primary">
+                    </div>
+                    <select class="border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-primary">
+                        <option>All Status</option>
+                        <option>Scheduled</option>
+                        <option>Completed</option>
+                        <option>Cancelled</option>
+                    </select>
+                    <input type="date" class="border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-primary">
+                    <button class="bg-primary text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-dark transition">Filter</button>
+                </div>
+
+                <!-- Summary Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
+                    <div class="bg-white rounded-xl shadow-sm p-6 border-l-4 border-primary">
+                        <p class="text-gray-500 text-sm">Today's Appointments</p>
+                        <h3 class="text-3xl font-bold text-gray-800 mt-1">12</h3>
+                        <p class="text-xs text-gray-500 mt-1">4 completed, 8 remaining</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-sm p-6 border-l-4 border-blue-400">
+                        <p class="text-gray-500 text-sm">This Week</p>
+                        <h3 class="text-3xl font-bold text-gray-800 mt-1">47</h3>
+                        <p class="text-xs text-blue-600 mt-1">89% attendance rate</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-sm p-6 border-l-4 border-yellow-400">
+                        <p class="text-gray-500 text-sm">Pending Confirmation</p>
+                        <h3 class="text-3xl font-bold text-gray-800 mt-1">6</h3>
+                        <p class="text-xs text-yellow-600 mt-1">Awaiting response</p>
+                    </div>
+                </div>
+
+                <!-- Appointments Table -->
+                <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+                    <div class="px-6 py-4 border-b">
+                        <h2 class="text-lg font-semibold text-gray-800">Appointment List</h2>
+                    </div>
+                    <table class="w-full">
+                        <thead class="bg-gray-50">
+                            <tr class="text-left text-gray-500 text-sm">
+                                <th class="px-6 py-4 font-medium">Patient</th>
+                                <th class="px-6 py-4 font-medium">Date &amp; Time</th>
+                                <th class="px-6 py-4 font-medium">Doctor</th>
+                                <th class="px-6 py-4 font-medium">Type</th>
+                                <th class="px-6 py-4 font-medium">Status</th>
+                                <th class="px-6 py-4 font-medium">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-100">
+                            <tr class="hover:bg-gray-50 transition">
+                                <td class="px-6 py-4">
+                                    <div class="flex items-center gap-3">
+                                        <div class="w-8 h-8 bg-teal-100 rounded-full flex items-center justify-center text-primary font-semibold text-xs">JD</div>
+                                        <div><p class="text-sm font-medium text-gray-800">Juan Dela Cruz</p><p class="text-xs text-gray-500">PID-2024-001</p></div>
+                                    </div>
+                                </td>
+                                <td class="px-6 py-4 text-sm text-gray-600">Apr 7, 2024<br><span class="text-xs text-gray-400">9:00 AM</span></td>
+                                <td class="px-6 py-4 text-sm text-gray-600">Dr. Reyes</td>
+                                <td class="px-6 py-4 text-sm text-gray-600">Routine Check-up</td>
+                                <td class="px-6 py-4"><span class="px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-700">Completed</span></td>
+                                <td class="px-6 py-4">
+                                    <a href="consultation.html" class="text-sm text-primary hover:text-dark transition mr-3">Consult</a>
+                                    <a href="patient-profile.html" class="text-sm text-gray-500 hover:text-gray-700 transition">Profile</a>
+                                </td>
+                            </tr>
+                            <tr class="hover:bg-gray-50 transition">
+                                <td class="px-6 py-4">
+                                    <div class="flex items-center gap-3">
+                                        <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 font-semibold text-xs">MS</div>
+                                        <div><p class="text-sm font-medium text-gray-800">Maria Santos</p><p class="text-xs text-gray-500">PID-2024-002</p></div>
+                                    </div>
+                                </td>
+                                <td class="px-6 py-4 text-sm text-gray-600">Apr 7, 2024<br><span class="text-xs text-gray-400">10:00 AM</span></td>
+                                <td class="px-6 py-4 text-sm text-gray-600">Dr. Cruz</td>
+                                <td class="px-6 py-4 text-sm text-gray-600">Follow-up</td>
+                                <td class="px-6 py-4"><span class="px-2 py-1 rounded-full text-xs font-medium bg-yellow-100 text-yellow-700">In Progress</span></td>
+                                <td class="px-6 py-4">
+                                    <a href="consultation.html" class="text-sm text-primary hover:text-dark transition mr-3">Consult</a>
+                                    <a href="patient-profile.html" class="text-sm text-gray-500 hover:text-gray-700 transition">Profile</a>
+                                </td>
+                            </tr>
+                            <tr class="hover:bg-gray-50 transition">
+                                <td class="px-6 py-4">
+                                    <div class="flex items-center gap-3">
+                                        <div class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center text-purple-600 font-semibold text-xs">RP</div>
+                                        <div><p class="text-sm font-medium text-gray-800">Roberto Padilla</p><p class="text-xs text-gray-500">PID-2024-003</p></div>
+                                    </div>
+                                </td>
+                                <td class="px-6 py-4 text-sm text-gray-600">Apr 7, 2024<br><span class="text-xs text-gray-400">11:00 AM</span></td>
+                                <td class="px-6 py-4 text-sm text-gray-600">Dr. Reyes</td>
+                                <td class="px-6 py-4 text-sm text-gray-600">New Consultation</td>
+                                <td class="px-6 py-4"><span class="px-2 py-1 rounded-full text-xs font-medium bg-blue-100 text-blue-700">Scheduled</span></td>
+                                <td class="px-6 py-4">
+                                    <a href="consultation.html" class="text-sm text-primary hover:text-dark transition mr-3">Consult</a>
+                                    <a href="patient-profile.html" class="text-sm text-gray-500 hover:text-gray-700 transition">Profile</a>
+                                </td>
+                            </tr>
+                            <tr class="hover:bg-gray-50 transition">
+                                <td class="px-6 py-4">
+                                    <div class="flex items-center gap-3">
+                                        <div class="w-8 h-8 bg-orange-100 rounded-full flex items-center justify-center text-orange-600 font-semibold text-xs">AL</div>
+                                        <div><p class="text-sm font-medium text-gray-800">Ana Lim</p><p class="text-xs text-gray-500">PID-2024-004</p></div>
+                                    </div>
+                                </td>
+                                <td class="px-6 py-4 text-sm text-gray-600">Apr 8, 2024<br><span class="text-xs text-gray-400">2:00 PM</span></td>
+                                <td class="px-6 py-4 text-sm text-gray-600">Dr. Garcia</td>
+                                <td class="px-6 py-4 text-sm text-gray-600">Hypertension Follow-up</td>
+                                <td class="px-6 py-4"><span class="px-2 py-1 rounded-full text-xs font-medium bg-blue-100 text-blue-700">Scheduled</span></td>
+                                <td class="px-6 py-4">
+                                    <a href="consultation.html" class="text-sm text-primary hover:text-dark transition mr-3">Consult</a>
+                                    <a href="patient-profile.html" class="text-sm text-gray-500 hover:text-gray-700 transition">Profile</a>
+                                </td>
+                            </tr>
+                            <tr class="hover:bg-gray-50 transition">
+                                <td class="px-6 py-4">
+                                    <div class="flex items-center gap-3">
+                                        <div class="w-8 h-8 bg-red-100 rounded-full flex items-center justify-center text-red-600 font-semibold text-xs">LR</div>
+                                        <div><p class="text-sm font-medium text-gray-800">Luisa Reyes</p><p class="text-xs text-gray-500">PID-2024-005</p></div>
+                                    </div>
+                                </td>
+                                <td class="px-6 py-4 text-sm text-gray-600">Apr 9, 2024<br><span class="text-xs text-gray-400">10:30 AM</span></td>
+                                <td class="px-6 py-4 text-sm text-gray-600">Dr. Cruz</td>
+                                <td class="px-6 py-4 text-sm text-gray-600">Urgent Consultation</td>
+                                <td class="px-6 py-4"><span class="px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-700">Cancelled</span></td>
+                                <td class="px-6 py-4">
+                                    <button class="text-sm text-primary hover:text-dark transition mr-3">Reschedule</button>
+                                    <a href="patient-profile.html" class="text-sm text-gray-500 hover:text-gray-700 transition">Profile</a>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+
+        <!-- New Appointment Modal -->
+        <div id="newApptModal" class="hidden fixed inset-0 bg-black bg-opacity-50 z-50 flex items-center justify-center">
+            <div class="bg-white rounded-xl shadow-xl p-8 w-full max-w-lg mx-4">
+                <div class="flex items-center justify-between mb-6">
+                    <h2 class="text-lg font-semibold text-gray-800">Schedule New Appointment</h2>
+                    <button onclick="document.getElementById('newApptModal').classList.add('hidden')" class="text-gray-400 hover:text-gray-600">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                    </button>
+                </div>
+                <div class="space-y-4">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Patient Name</label>
+                        <input type="text" placeholder="Search patient..."
+                            class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent">
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Date</label>
+                            <input type="date" class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Time</label>
+                            <input type="time" class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Doctor</label>
+                        <select class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary">
+                            <option>Dr. Reyes</option>
+                            <option>Dr. Cruz</option>
+                            <option>Dr. Garcia</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Appointment Type</label>
+                        <select class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary">
+                            <option>Routine Check-up</option>
+                            <option>Follow-up Consultation</option>
+                            <option>New Consultation</option>
+                            <option>Urgent Care</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Notes (optional)</label>
+                        <textarea rows="3" placeholder="Additional notes..."
+                            class="w-full border border-gray-300 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent resize-none"></textarea>
+                    </div>
+                </div>
+                <div class="flex gap-3 mt-6">
+                    <button onclick="document.getElementById('newApptModal').classList.add('hidden')"
+                        class="flex-1 border border-gray-300 text-gray-700 px-4 py-2 rounded-lg text-sm font-medium hover:bg-gray-50 transition">Cancel</button>
+                    <button class="flex-1 bg-primary text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-dark transition">Schedule</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
